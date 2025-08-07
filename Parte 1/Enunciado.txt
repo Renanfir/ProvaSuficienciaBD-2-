@@ -1,0 +1,17 @@
+O cenário a ser modelado é uma empresa que divulga informações sobre salas de cinema em localidades do sul do Brasil. Para tanto, apurou-se as seguintes informações:
+
+haverá um sítio onde internautas encontrarão informações sobre todos os filmes em cartaz em cada um dos cinemas de cada localidade;
+
+há cinemas que apresentam mais de uma sala de apresentação. A sala deve ser registrada contendo: nome, número de lugares e tipo (IMAX, XD, 4DX, etc);
+
+poderão ser realizadas consultas das sessões de cada filme em cada cinema, com dia da semana, horário, preço do ingresso e sala;
+
+deverão estar disponíveis informações a respeito do filme, como: título, sinopse, duração e elenco principal (atores);
+
+o filme também deverá apresentar um ou mais gêneros (ex.: ação, comédia, animação, policial, etc) e uma classificação (livre, 12 anos, etc);
+
+ainda, o filme necessariamente terá um formato (legendado, dublado, 3D dublado, etc);
+
+ao escolherem a sessão desejada, os usuários/internautas do sítio poderão consultar os dados do cinema (endereço completo e telefone do local onde estiver passando o filme).
+
+Atendo-se ao aspecto de “armazenamento de dados” do cenário apresentado, elabore o Modelo Entidade Relacionamento (projeto físico) normalizado. Constitua as tabelas com atributos básicos indicados na descrição acima, além é claro, dos que você julgar importantes para a implementação da interface ao usuário.
